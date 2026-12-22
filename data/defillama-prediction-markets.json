@@ -21,7 +21,7 @@
     "name": "Polymarket",
     "logo": "https://icons.llamao.fi/icons/protocols/polymarket?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 291400000,
+    "tvl": 291790000,
     "volume_7d": 1361000000,
     "fees_7d": 34060000,
     "revenue_7d": 4110000.0000000005,
@@ -29,16 +29,16 @@
     "volume_30d": 5994000000,
     "fees_30d": 146620000,
     "revenue_30d": 20430000,
-    "volume_24h": 163590000,
-    "fees_24h": 3940000,
-    "revenue_24h": 533387
+    "volume_24h": 160890000,
+    "fees_24h": 3900000,
+    "revenue_24h": 495402
   },
   {
     "rank": 3,
     "name": "Predict Fun",
     "logo": "https://icons.llamao.fi/icons/protocols/predict-fun?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 7670000,
+    "tvl": 7860000,
     "volume_7d": 142530000,
     "fees_7d": 1460000,
     "revenue_7d": 647415,
@@ -46,9 +46,9 @@
     "volume_30d": 565000000,
     "fees_30d": 5750000,
     "revenue_30d": 2710000,
-    "volume_24h": 19750000,
-    "fees_24h": 205173,
-    "revenue_24h": 86917
+    "volume_24h": 19300000,
+    "fees_24h": 198943,
+    "revenue_24h": 85239
   },
   {
     "rank": 4,
@@ -63,7 +63,7 @@
     "volume_30d": 331250000,
     "fees_30d": 0,
     "revenue_30d": 0,
-    "volume_24h": 12940000,
+    "volume_24h": 11890000,
     "fees_24h": 0,
     "revenue_24h": 0
   },
@@ -97,9 +97,9 @@
     "volume_30d": 157340000,
     "fees_30d": 288840,
     "revenue_30d": 288840,
-    "volume_24h": 2410000,
-    "fees_24h": 4267,
-    "revenue_24h": 4267
+    "volume_24h": 2330000,
+    "fees_24h": 3909,
+    "revenue_24h": 3909
   },
   {
     "rank": 7,
@@ -114,9 +114,9 @@
     "volume_30d": 107950000,
     "fees_30d": 2784,
     "revenue_30d": 2763,
-    "volume_24h": 4510000,
-    "fees_24h": 153,
-    "revenue_24h": 153
+    "volume_24h": 4400000,
+    "fees_24h": 114,
+    "revenue_24h": 114
   },
   {
     "rank": 8,
