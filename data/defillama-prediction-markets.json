@@ -5,14 +5,14 @@
     "logo": "https://icons.llamao.fi/icons/protocols/kalshi?w=48&h=48",
     "chains": "1 chain",
     "tvl": null,
-    "volume_7d": 4022999999.9999995,
+    "volume_7d": 4683000000,
     "fees_7d": 0,
     "revenue_7d": 0,
     "mcap_tvl": null,
-    "volume_30d": 19553000000,
+    "volume_30d": 20212000000,
     "fees_30d": 0,
     "revenue_30d": 0,
-    "volume_24h": 706420000,
+    "volume_24h": 659160000,
     "fees_24h": 0,
     "revenue_24h": 0
   },
@@ -21,24 +21,24 @@
     "name": "Polymarket",
     "logo": "https://icons.llamao.fi/icons/protocols/polymarket?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 300930000,
-    "volume_7d": 1272000000,
-    "fees_7d": 32530000,
+    "tvl": 301250000,
+    "volume_7d": 1286000000,
+    "fees_7d": 32990000.000000004,
     "revenue_7d": 3570000,
     "mcap_tvl": null,
-    "volume_30d": 5872000000,
-    "fees_30d": 142740000,
+    "volume_30d": 5886000000,
+    "fees_30d": 143200000,
     "revenue_30d": 19180000,
-    "volume_24h": 192690000,
-    "fees_24h": 4950000,
-    "revenue_24h": 708101
+    "volume_24h": 190930000,
+    "fees_24h": 4910000,
+    "revenue_24h": 669145
   },
   {
     "rank": 3,
     "name": "Predict Fun",
     "logo": "https://icons.llamao.fi/icons/protocols/predict-fun?w=48&h=48",
     "chains": "2 chains",
-    "tvl": 7970000,
+    "tvl": 8750000,
     "volume_7d": 148960000,
     "fees_7d": 1510000,
     "revenue_7d": 665017,
@@ -46,9 +46,9 @@
     "volume_30d": 596400000,
     "fees_30d": 6060000,
     "revenue_30d": 2810000,
-    "volume_24h": 22140000,
-    "fees_24h": 225231,
-    "revenue_24h": 103294
+    "volume_24h": 21260000,
+    "fees_24h": 219163,
+    "revenue_24h": 98462
   },
   {
     "rank": 4,
@@ -63,7 +63,7 @@
     "volume_30d": 299230000,
     "fees_30d": 0,
     "revenue_30d": 0,
-    "volume_24h": 10310000,
+    "volume_24h": 10120000,
     "fees_24h": 0,
     "revenue_24h": 0
   },
@@ -98,8 +98,8 @@
     "fees_30d": 3644,
     "revenue_30d": 3614,
     "volume_24h": 4380000,
-    "fees_24h": 268,
-    "revenue_24h": 268
+    "fees_24h": 266,
+    "revenue_24h": 266
   },
   {
     "rank": 7,
@@ -114,9 +114,9 @@
     "volume_30d": 143020000,
     "fees_30d": 262351,
     "revenue_30d": 262351,
-    "volume_24h": 4870000,
-    "fees_24h": 10261,
-    "revenue_24h": 10261
+    "volume_24h": 4500000,
+    "fees_24h": 10344,
+    "revenue_24h": 10344
   },
   {
     "rank": 8,
